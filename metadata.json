@@ -1,0 +1,6 @@
+{
+  "name": "Rupkotha Shopping Centre",
+  "description": "A premium modern full-stack E-commerce mobile app with advanced AI recommendations, product catalog, digital checkout, order tracking, and live support chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
